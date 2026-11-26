@@ -27,7 +27,8 @@
 
   <arg name="arm"  default="True"/>
   <arg name="wrist_model"  default="wrist-2017"/>
-  <arg name="end_effector"  default="schunk-wsg"/>
+  <arg name="end_effector" default="schunk-wsg"/>
+  <arg name="use_curl_tendons" default="false"/>
   <arg name="ft_sensor"  default="schunk-ft"/>
   <arg name="laser_model"  default="sick-571"/>
   <arg name="camera_model"  default="orbbec-astra"/>
@@ -57,17 +58,18 @@
   </rosparam>
 
   <param name="mujoco_xml"
-         command="xacro $(arg scene_xml)
+        command="xacro $(arg scene_xml)
                   arm:=$(arg arm)
                   wrist_model:=$(arg wrist_model)
                   end_effector:=$(arg end_effector)
+                  use_curl_tendons:=$(arg use_curl_tendons)
                   ft_sensor:=$(arg ft_sensor)
                   laser_model:=$(arg laser_model)
                   camera_model:=$(arg camera_model)
                   no_safety_eps:=$(arg no_safety_eps)
                   base_type:=$(arg base_type)
                   rgbd_sensors:=$(arg rgbd_sensors)
-                  -o $(arg xacro_outpath)"> <!-- hack writing xml to file instead of using rosparam because of MuJoCo Bug -->
+                  -o $(arg xacro_outpath)">
   </param>
 
   <!-- <rosparam file="$(arg mujoco_plugin_config)" subst_value="true" /> -->
