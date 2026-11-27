@@ -29,6 +29,7 @@
   <arg name="wrist_model"  default="wrist-2017"/>
   <arg name="end_effector" default="schunk-wsg"/>
   <arg name="use_curl_tendons" default="false"/>
+  <arg name="enable_play_envelope" default="true"/>
   <arg name="ft_sensor"  default="schunk-ft"/>
   <arg name="laser_model"  default="sick-571"/>
   <arg name="camera_model"  default="orbbec-astra"/>
@@ -63,6 +64,7 @@
                   wrist_model:=$(arg wrist_model)
                   end_effector:=$(arg end_effector)
                   use_curl_tendons:=$(arg use_curl_tendons)
+                  enable_play_envelope:=$(arg enable_play_envelope)
                   ft_sensor:=$(arg ft_sensor)
                   laser_model:=$(arg laser_model)
                   camera_model:=$(arg camera_model)

@@ -3,6 +3,7 @@
   <!-- Defaults for direct Xacro invocation. A launch-file argument overrides these. -->
   <xacro:arg name="end_effector" default="schunk-wsg-cupro-4"/>
   <xacro:arg name="use_curl_tendons" default="true"/>
+  <xacro:arg name="enable_play_envelope" default="false"/>
 
   <!-- <compiler angle="radian" autolimits="false" /> -->
   <compiler angle="radian" autolimits="true" balanceinertia="true" />
