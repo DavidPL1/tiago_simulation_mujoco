@@ -29,7 +29,7 @@
   <arg name="wrist_model"  default="wrist-2017"/>
   <arg name="end_effector" default="schunk-wsg"/>
   <arg name="use_curl_tendons" default="false"/>
-  <arg name="enable_play_envelope" default="true"/>
+  <arg name="enable_play_envelope" default="false"/>
   <arg name="ft_sensor"  default="schunk-ft"/>
   <arg name="laser_model"  default="sick-571"/>
   <arg name="camera_model"  default="orbbec-astra"/>
